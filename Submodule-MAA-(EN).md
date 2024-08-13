@@ -35,6 +35,12 @@ ALAS does not currently include the MAA packages, so you have to manually downlo
    - some functions work better on the Chinese Arknights client and may not be fully optimized/enabled for global.
    - don't use the standalone MAA executable while using the MAA integration from ALAS.
 
+7. To use the copilot under Task.MaaCopilot.name, make sure to assign the path of MAA's native copilot resource folder to 'MaaCopilot.FileName.help'.
+
+![step5](https://github.com/user-attachments/assets/1f77b063-2d6b-4c36-9658-76b63545210e)
+
+(Usually, the same path as used in step 6 with the addition of '\resource\copilot')
+
 
 ## Getting Started
 
